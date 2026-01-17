@@ -1,0 +1,16 @@
+{
+  "name": "2fa-code-generator",
+  "version": "1.0.0",
+  "description": "Web application for customers to get 2FA codes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "sql.js": "^1.10.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "otplib": "^12.0.1"
+  }
+}
